@@ -1,0 +1,25 @@
+JUJUTSU MOD  -  Minecraft 1.20.1 / Forge 47.x
+
+COMO COMPILAR (igual que el mod de Flash): subir todo este contenido a un repositorio nuevo de GitHub;
+la pestaña Actions genera el .jar en "Artifacts" (jujutsumod-jar).
+
+COMO CONSEGUIR UNA TECNICA
+  - Crafteando un pergamino (pestaña "Jujutsu Mod" del creativo), o
+  - con un operador:  /jjk technique limitless | shrine | heavenly | none     (/jjk refill rellena todo)
+
+TECLAS (se pueden cambiar en Controles > Jujutsu Mod)
+  Z X C  = habilidades 1-3      V = Expansion de Dominio
+  R      = Tecnica Maldita Inversa (curar)
+  G      = Refuerzo de energia maldita (fuerza/velocidad/resistencia a cambio de energia)
+  B      = Pasiva (Infinito, solo Sin Limites)
+
+TECNICAS
+  Sin Limites:   Azul (atrae), Rojo (repulsion), Purpura Hueco (rayo destructor), Vacio Ilimitado (dominio)
+  Santuario:     Desmantelar (cortes), Cortar (dano segun vida del objetivo), Fuga (flecha de fuego), Santuario Malevolo (dominio)
+  Restriccion Celestial: sin energia maldita, mas fuerza/velocidad/vida; Impulso, Golpe al Suelo, Rafaga, Potencia Maxima
+
+EXTRAS
+  Destello Negro (golpe critico x2.5 aleatorio), Dedo Maldito (+25 energia max, hasta 8),
+  Amuleto del Destello Negro (barra rapida: sube la probabilidad), Venda Maldita (casco: -20% coste, x2 regeneracion),
+  Uniforme (set completo: +30 energia), Lanza Invertida / Katana de Alma Dividida / Nube Juguetona,
+  Espiritus Malditos (aparecen de noche; solo la energia maldita y las armas hechizadas los dañan bien).

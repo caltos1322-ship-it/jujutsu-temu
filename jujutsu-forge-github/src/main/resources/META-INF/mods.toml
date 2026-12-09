@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="jujutsumod"
+version="1.0.0"
+displayName="Jujutsu Mod"
+description='''
+Energia maldita, tecnicas innatas (Limitless, Shrine, Heavenly Restriction), dominios, armas hechizadas y espiritus malditos.
+'''
+
+[[dependencies.jujutsumod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.jujutsumod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
